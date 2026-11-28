@@ -374,6 +374,8 @@ function footerHtml() {
     <a href="https://wise.com/pay/business/lodripeterjozsef" target="_blank" rel="noopener noreferrer" style="color:#62e6c9;text-decoration:none;border:1px solid rgba(98,230,201,0.35);border-radius:8px;padding:0.45rem 0.9rem;background:rgba(98,230,201,0.06);">wise</a>
   </div>
   <nav aria-label="Constellation sister sites" style="display:flex;gap:0.9rem;justify-content:center;flex-wrap:wrap;font-size:0.72rem;margin-bottom:1rem;">
+    <a href="https://pocoo.8b.is/" target="_blank" rel="noopener noreferrer" style="color:#62e6c9;text-decoration:none;font-weight:600;">✦ pocoo.8b.is (main blog)</a> ·
+    <a href="https://ayeos.com" target="_blank" rel="noopener noreferrer" style="color:#62e6c9;text-decoration:none;font-weight:600;">✦ ayeos.com</a> ·
     <a href="https://koan.vaked.dev" target="_blank" rel="noopener noreferrer" style="color:#e8b05c;text-decoration:none;">✧ koan.vaked.dev (the hub)</a> ·
     <a href="https://go.vaked.dev" target="_blank" rel="noopener noreferrer" style="color:#62e6c9;text-decoration:none;">go.vaked.dev ✦ launcher</a> ·
     <a href="https://pocoo.vaked.dev" target="_blank" rel="noopener noreferrer" style="color:#a59fc4;text-decoration:none;">pocoo.vaked.dev</a> ·
