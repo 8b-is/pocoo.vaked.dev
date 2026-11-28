@@ -48,7 +48,7 @@
     { n: "water", c: 0, a: 0.8 }, { n: "ayeos", c: 0, a: 0.9 },
     { n: "kernel8", c: 2, a: 0.5 }, { n: "vaked", c: 1, a: 0.7 },
     { n: "hf-mac", c: 0, a: 0.6 }, { n: "hermes", c: 1, a: 1.0 },
-    { n: "openclaw", c: 1, a: 0.8 }, { n: "quant-prox", c: 0, a: 0.7 },
+    { n: "ayeorb", c: 1, a: 0.8 }, { n: "quant-prox", c: 0, a: 0.7 },
     { n: "entheai", c: 0, a: 0.9 }, { n: "headroom", c: 2, a: 0.5 },
     { n: "ravynos", c: 2, a: 0.4 }, { n: "blackhole", c: 1, a: 0.6 },
   ];
